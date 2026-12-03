@@ -19,6 +19,9 @@ My responsibility was to ensure that the team's findings were reliable, consiste
 - Combined individual findings into a coherent business recommendation.
 - Prepared the final summary for the stakeholder presentation.
 
+## Findings and Recommendations
+[View our recommendations](https://github.com/andri-klymchuk/daca-portfolio/blob/main/portfolio/week-1/Findings%20and%20Recommendations.md)
+
 ## Team's Shared Work
 
 [View the complete team analysis](https://github.com/martin-chizhov/urbanstyle-marketing-data/tree/main/portfolio/week-1)
