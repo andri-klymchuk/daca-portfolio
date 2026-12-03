@@ -1,4 +1,4 @@
-# Week 1: SQL basics — Data Validation & Business Synthesis
+# Week 1: Data Validation & Business Synthesis
 
 ## Project Overview
 
