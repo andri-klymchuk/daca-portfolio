@@ -12,6 +12,6 @@ Build practical data-analysis skills in SQL, Python and visualisation, and creat
 | Week | Topic | Status |
 |---|---|---|
 | 0 | Onboarding | Completed |
-| 1 | SQL basics | In progress |
-| 2 | SQL cleaning | Upcoming |
-| 3 | SQL ----- | Upcoming |
+| 1 | SQL basics | Completed |
+| 2 | SQL cleaning | In progress |
+| 3 | SQL JOINs | Upcoming |
