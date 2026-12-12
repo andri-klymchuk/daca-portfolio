@@ -8,4 +8,4 @@ I used AI only to verify some synthaxes this week.
  
 There are sales IDs in the right order (1 to 10118) from row 1 to row 10118. There are duplicates after that from row 10120 to row 15234. 
 
-The sudden appearance of duplicates after entering all the basic data indicates an error that occurred recently and is not systemic (according to business logic) or that duplicates were intentionally entered (for educational purposes).
+The sudden appearance of the duplicates after all the basic data indicates either an error that occurred recently and is not systemic (according to business logic), or that the duplicates were added intentionally (for educational purposes).
