@@ -50,3 +50,13 @@ GROUP BY
         WHEN s.sale_id IS NULL THEN 'Lost (no purchases)'
         ELSE 'Active (has purchased)'
     END;
+
+
+SELECT
+    DATE_TRUNC('month', c.registration_date) AS registration_month,
+    COUNT(*) AS lost_customers
+FROM customers c
+LEFT JOIN sales s ON c.customer_id = s.customer_id
+WHERE s.sale_id IS NULL
+GROUP BY DATE_TRUNC('month', c.registration_date)
+ORDER BY registration_month;
